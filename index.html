@@ -39,17 +39,6 @@ body {
 .step { display: none; }
 .step.active { display: block; }
 
-.loader {
-  border: 5px solid rgba(255,255,255,0.25);
-  border-top: 5px solid #38bdf8;
-  border-radius: 50%;
-  width: 50px;
-  height: 50px;
-  animation: spin 1s linear infinite;
-}
-
-@keyframes spin { to { transform: rotate(360deg); } }
-
 .name {
   font-size: 3rem;
   background: linear-gradient(90deg,#38bdf8,#a78bfa);
@@ -210,7 +199,6 @@ body {
   font-size: 1.1rem;
 }
 
-/* Resume button (uses same gradient language) */
 .resume-btn {
   display: inline-block;
   margin-top: 30px;
@@ -221,17 +209,6 @@ body {
   text-decoration: none;
   font-weight: 600;
   font-size: 1.1rem;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.resume-btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 30px rgba(56,189,248,0.4);
-}
-
-/* Hide scroll hint on LAST page */
-.page:last-child .hint {
-  display: none;
 }
 
 .hint {
@@ -250,11 +227,6 @@ body {
   <button id="skip">Skip Intro</button>
 
   <div class="step active">
-    <div class="loader"></div>
-    <p>Loading...</p>
-  </div>
-
-  <div class="step">
     <h1 class="fade name">G G Harish</h1>
     <h2 class="fade role">Data Analyst</h2>
   </div>
